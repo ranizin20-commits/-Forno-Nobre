@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio | Forno Nobre</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="cabecalho-cardapio">
+        <h1>FORNO NOBRE</h1>
+        <p>Escolha sua pizza favorita!</p>
+        <a href="index.html" class="botao">VOLTAR AO INÍCIO</a>
+    </header>
+
+    <main>
+        <section id="cardapio">
+            <h2>Nosso Cardápio</h2>
+
+            <div class="lista-pizzas">
+
+                <!-- CALABRESA -->
+                <div class="pizza">
+                    <img src="imagens/calabresa.jpg" alt="Pizza de calabresa">
+                    <h3>Pizza de Calabresa</h3>
+                    <p>Calabresa, queijo e molho especial.</p>
+
+                    <label for="tamanho-calabresa">Escolha o tamanho:</label>
+                    <select id="tamanho-calabresa">
+                        <option value="P">P - R$ 30,00</option>
+                        <option value="M">M - R$ 35,00</option>
+                        <option value="G">G - R$ 42,00</option>
+                    </select>
+
+                    <button onclick="adicionarAoPedido('Pizza de Calabresa', document.getElementById('tamanho-calabresa').value)">
+                        Adicionar
+                    </button>
+                </div>
+
+                <!-- MUSSARELA -->
+                <div class="pizza">
+                    <img src="imagens/mussarela.jpg" alt="Pizza de mussarela">
+                    <h3>Pizza de Mussarela</h3>
+                    <p>Queijo mussarela e molho especial.</p>
+
+                    <label for="tamanho-mussarela">Escolha o tamanho:</label>
+                    <select id="tamanho-mussarela">
+                        <option value="P">P - R$ 30,00</option>
+                        <option value="M">M - R$ 35,00</option>
+                        <option value="G">G - R$ 42,00</option>
+                    </select>
+
+                    <button onclick="adicionarAoPedido('Pizza de Mussarela', document.getElementById('tamanho-mussarela').value)">
+                        Adicionar
+                    </button>
+                </div>
+
+                <!-- FRANGO -->
+                <div class="pizza">
+                    <img src="imagens/frango.jpg" alt="Pizza de frango">
+                    <h3>Pizza de Frango</h3>
+                    <p>Frango, queijo e molho especial.</p>
+
+                    <label for="tamanho-frango">Escolha o tamanho:</label>
+                    <select id="tamanho-frango">
+                        <option value="P">P - R$ 30,00</option>
+                        <option value="M">M - R$ 35,00</option>
+                        <option value="G">G - R$ 42,00</option>
+                    </select>
+
+                    <button onclick="adicionarAoPedido('Pizza de Frango', document.getElementById('tamanho-frango').value)">
+                        Adicionar
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="carrinho">
+            <h2>Meu Pedido</h2>
+
+            <div id="itens-carrinho"></div>
+
+            <h3>Total: R$ <span id="total">0.00</span></h3>
+
+            <button onclick="limparCarrinho()">Limpar pedido</button>
+
+            <div id="finalizacao">
+                <h2>Finalizar Pedido</h2>
+
+                <input type="text" id="nome-cliente"
+                    placeholder="Seu nome">
+
+                <input type="text" id="endereco-cliente"
+                    placeholder="Seu endereço">
+
+                <select id="pagamento">
+                    <option value="">Forma de pagamento</option>
+                    <option value="Pix">Pix</option>
+                    <option value="Dinheiro">Dinheiro</option>
+                    <option value="Cartão">Cartão</option>
+                </select>
+
+                <button onclick="finalizarPedido()">
+                    Enviar pedido pelo WhatsApp
+                </button>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
