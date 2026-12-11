@@ -1,0 +1,174 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    background-color: #080D18;
+}
+
+/* IMAGEM DE FUNDO DA PÁGINA INICIAL */
+
+.inicio {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+
+    background:
+        linear-gradient(rgba(8, 13, 24, 0.78), rgba(8, 13, 24, 0.88)),
+        url("https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1600&q=85");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.conteudo-inicio h1 {
+    font-size: 55px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.conteudo-inicio p {
+    font-size: 20px;
+    color: #EAF2FF;
+    margin-bottom: 30px;
+}
+
+/* BOTÕES */
+
+.botao,
+button {
+    display: inline-block;
+    background-color: #1677E8;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover,
+button:hover {
+    background-color: #0D5DBB;
+}
+
+/* PÁGINA DO CARDÁPIO */
+
+body:has(.cabecalho-cardapio) {
+    background:
+        linear-gradient(rgba(8, 13, 24, 0.88), rgba(8, 13, 24, 0.93)),
+        url("https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1600&q=85");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* CABEÇALHO */
+
+.cabecalho-cardapio {
+    padding: 30px 20px;
+    text-align: center;
+    background-color: rgba(8, 13, 24, 0.75);
+}
+
+/* CARDÁPIO */
+
+#cardapio {
+    padding: 30px 20px;
+}
+
+.lista-pizzas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.pizza {
+    background: rgba(16, 43, 80, 0.92);
+    border: 1px solid #1677E8;
+    border-radius: 14px;
+    padding: 18px;
+    width: 260px;
+    text-align: center;
+}
+
+.pizza img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.pizza h3 {
+    color: white;
+}
+
+.pizza p {
+    color: #EAF2FF;
+}
+
+/* CARRINHO */
+
+#carrinho {
+    background: rgba(8, 13, 24, 0.94);
+    border: 1px solid #1677E8;
+    border-radius: 14px;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 700px;
+}
+
+#itens-carrinho {
+    text-align: left;
+}
+
+.item-carrinho {
+    padding: 10px;
+    border-bottom: 1px solid #29496F;
+}
+
+/* FINALIZAÇÃO */
+
+#finalizacao {
+    margin-top: 25px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #1677E8;
+    border-radius: 7px;
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .conteudo-inicio h1 {
+        font-size: 38px;
+    }
+
+    .conteudo-inicio p {
+        font-size: 17px;
+    }
+
+    .pizza {
+        width: 100%;
+    }
+}
